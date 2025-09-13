@@ -1,5 +1,6 @@
 [app]
 video_source = "pexels" # "pexels" or "pixabay"
+# 如果果你主要需要高质量的照片和视频，Pexels可能更适合你；如果你需要多样化的视觉素材，Pixabay则是一个不错的选择。
 
 # 是否隐藏配置面板
 hide_config = false
